@@ -18,7 +18,7 @@ One program answers a whole set of 10 puzzles in a single run (at most 60 second
 
 ## Practice-set score
 
-600,000 / 1,000,000 — solves i001–i006 of the kit's practice set in ~20 s (the house baseline line-guess 1.0.0 scores 200,000 on the same set).
+600,000 / 1,000,000 — solves i001–i006 of the kit's practice set in ~14 s (the house baseline line-guess 1.0.0 scores 200,000 on the same set).
 
 ## Run
 
