@@ -28,7 +28,7 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 // ---- work budget (counted in line solves; 1 solve ~= one DP pass over a line) ----
 let workUsed = 0;
-const TOTAL_WORK = 600000;
+const TOTAL_WORK = 450000;
 const PER_PUZZLE_WORK = 150000;
 const EXACT_WORK_CAP = 120000; // per puzzle: probing DFS share of the budget
 
